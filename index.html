@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gym Beginners Challenge</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <h1>Gym Beginners Weekly Challenge</h1>
+
+  <div id="challenges">
+    <h2>Weekly Challenges</h2>
+
+    <div class="challenge">
+      <p>Workout 3 times this week</p>
+      <button onclick="completeChallenge(0)">Mark as Completed</button>
+    </div>
+
+    <div class="challenge">
+      <p>30 minutes cardio twice</p>
+      <button onclick="completeChallenge(1)">Mark as Completed</button>
+    </div>
+
+    <div class="challenge">
+      <p>Attend gym 3 days in a row</p>
+      <button onclick="completeChallenge(2)">Mark as Completed</button>
+    </div>
+  </div>
+
+  <div id="progress">
+    <h2>Progress</h2>
+    <p id="completed">Completed: 0 / 3</p>
+    <p id="points">Points: 0</p>
+  </div>
+
+  <div id="leaderboard">
+    <h2>Leaderboard</h2>
+    <ol>
+      <li>Alex – 30 pts</li>
+      <li>paul – <span id="yourPoints">0</span> pts</li>
+      <li>John – 10 pts</li>
+    </ol>
+  </div>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
